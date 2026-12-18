@@ -1,2 +1,6 @@
-# Titan-Zero-Field
-Field Service App with activity stream, chat interface with inputs such as voice, chat and camera. With mobile app for field workers and owners app.
+# Titan-Zero-Field — Titan Zero integration reference
+
+**Current repository role | 18 December 2026:** retained source, design and verification evidence for the one native [Titan Zero platform](https://github.com/Masterleeaus/Titan-Zero) at https://titanzero.pro. Field experience/PWA, activity stream and multimodal composer No separate product launch, signup, subscription, customer record writer or model runtime. Existing source is not proof of live integration; preserve it until native acceptance, data reconciliation, licence review and rollback are verified.
+
+## Current product contract
+[Titan Zero roadmap #615](https://github.com/Masterleeaus/Titan-Zero/issues/615) and [integration owner #788](https://github.com/Masterleeaus/Titan-Zero/issues/788) govern delivery. One Business/Field/Customer adaptive experience, persistent chat plus structured screens, website popup/embedded/optional PWA, canonical enquiry → quote → booking/job → completion → invoice/payment and retention. Phone/email/SMS/WhatsApp and supported channels use customer-owned accounts/direct billing. Independent Free Scheduling & Enquiries Manager remains local and zero-hosted-cost; paid Assistant is reactive, Team governed proactive. Zero constructs, Infinity challenges and proposes an alternative, Unity synthesises both proposals, Variation offers economically viable choices. No Central/Logto or duplicated authority. Preserve original tests, source provenance, secure tool/tenant boundaries, and verified evidence; do not revive a historical product direction.
